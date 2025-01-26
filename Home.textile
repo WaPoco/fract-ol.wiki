@@ -1,0 +1,3 @@
+# fract-ol wiki
+I rendered the Mandelbrot and the Julia-set: The mathematical definition of the Julia-set J(f)={z in C | |f(z)| <= C } and the Mandelbrot    
+z_n+1 = z_n+1 + c
